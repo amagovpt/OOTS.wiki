@@ -1,7 +1,7 @@
 ### Propósito 
 ***
 
-Este Código de Conduta estabelece os princípios orientadores da participação na comunidade de prática de interoperabilidade. Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para a interoperabilidade transfronteiriça e a modernização digital da administração pública. 
+Este Código de Conduta estabelece os princípios orientadores da participação na comunidade de prática de interoperabilidade. Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para a interoperabilidade transfronteiriça e para a modernização digital da administração pública. 
 
 ### 1. Princípios fundamentais 
 
