@@ -5,7 +5,7 @@ Este Código de Conduta estabelece os princípios orientadores da participação
 
 ### 1. Princípios fundamentais 
 
-**Respeito mútuo **
+**Respeito mútuo**
 Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência. 
 
 **Colaboração ativa**
