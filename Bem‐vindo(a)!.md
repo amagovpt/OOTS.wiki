@@ -7,6 +7,6 @@ A comunidade atua como um fórum aberto e inclusivo, onde todos os membros são 
 Ao integrar esta comunidade de prática, os seus membros passam a fazer parte de uma rede empenhada em reforçar a cooperação, acelerar a transformação digital dos serviços públicos e valorizar o papel das administrações públicas na construção de uma Europa mais próxima dos seus cidadãos.
 Convidamo-lo(a) a participar ativamente, contribuindo com a sua experiência, visão e compromisso para o sucesso coletivo desta missão europeia.
 
-Pode consultar o Código de Conduta [aqui](url)](https://github.com/amagovpt/OOTS/wiki/C%C3%B3digo-de-Conduta).
+Pode consultar o Código de Conduta [aqui](url)]
 
 Seja bem-vindo(a)!
