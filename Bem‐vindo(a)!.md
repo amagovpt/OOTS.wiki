@@ -1,3 +1,5 @@
+![alt](<img width="6912" height="3456" alt="Blue and White Modern Welcome Banner" src="https://github.com/user-attachments/assets/e17028ff-994e-45ab-85a5-26b6241016df" />)
+
 A comunidade de prática do Once-Only Technical System (OOTS) é um espaço de colaboração dedicado à partilha de conhecimento, experiências e boas práticas entre os profissionais e entidades envolvidas na implementação do princípio do "once-only" no contexto europeu. Esta comunidade surge como resposta à necessidade de promover uma abordagem coordenada e sustentável à interoperabilidade transfronteiriça em Portugal, facilitando o acesso a serviços públicos digitais eficientes, seguros e centrados no cidadão.
 
 O principal objetivo da comunidade é apoiar a adoção e o desenvolvimento técnico do OOTS em Portugal, criando sinergias entre elementos de equipas técnicas e autoridades competentes participantes. A comunidade promove a discussão de soluções e desafios técnicas, contribuindo para o alinhamento com o regulamento Single Digital Gateway (SDGR) e outros instrumentos relevantes da União Europeia.
