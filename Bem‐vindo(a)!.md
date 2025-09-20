@@ -1,4 +1,4 @@
-![Bem vindo(a) à Comunidade de Prática do Once-Only Technical System](https://github.com/amagovpt/OOTS/blob/main/Comunidade%20de%20Pr%C3%A1tica%20do%20OOTS.png)
+![Bem vindo(a) à Comunidade de Prática do Once-Only Technical System](https://github.com/amagovpt/OOTS/blob/main/Comunidade%20de%20Pr%C3%A1tica%20do%20OOTS%20banner.png)
 
 A comunidade de prática do Once-Only Technical System (OOTS) é um espaço de colaboração dedicado à partilha de conhecimento, experiências e boas práticas entre os profissionais e entidades envolvidas na implementação do princípio do "once-only" no contexto europeu. Esta comunidade surge como resposta à necessidade de promover uma abordagem coordenada e sustentável à interoperabilidade transfronteiriça em Portugal, facilitando o acesso a serviços públicos digitais eficientes, seguros e centrados no cidadão.
 
