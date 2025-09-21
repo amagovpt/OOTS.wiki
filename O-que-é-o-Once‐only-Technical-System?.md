@@ -15,5 +15,6 @@ O primeiro evento teve lugar na Finlândia (outubro de 2024), seguiu depois para
 **Participa, acompanha as iniciativas e junta-te a esta rede em crescimento para construir connosco serviços públicos digitais mais simples e conectados em toda a Europa.**
 
 Sabe mais sobre o OOTS em: 
-* [[text](url)](https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com)
-* [[text](url)](https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com)
+* [[Once-Only Hub](url)](https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com)
+* [[Interoperable Europe](url)](https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com)
+* [[Europe Goes Once-Only | Edition Croatia 2025](url)](https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com) 
