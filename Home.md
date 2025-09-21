@@ -3,3 +3,5 @@ Esta wiki é um espaço vivo da comunidade de prática do Once-Only Technical Sy
 Não existe um formato fixo nem um destino final: os conteúdos vão evoluindo conforme as discussões, os desafios e os interesses que surjam. A flexibilidade é a essência deste espaço: aberto a adaptações e a melhorias contínuas.
 
 Mais do que um repositório, esta wiki é um reflexo da colaboração entre pessoas e equipas. Participar significa deixar a sua marca neste processo coletivo, ajudando a manter viva a dinâmica da comunidade e a reforçar o espírito de cooperação.
+
+Convidamos-te a explorar os conteúdos, a participar nas discussões e a propor novas secções ou melhorar o que já existe. Quanto mais diversa for a participação, mais rica será a base de conhecimento que estamos a construir.
