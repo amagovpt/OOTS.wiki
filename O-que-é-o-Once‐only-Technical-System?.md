@@ -6,9 +6,7 @@ Na prática, o OOTS funciona como uma infraestrutura técnica que permite a troc
 
 O grande impacto desta abordagem está na interoperabilidade: diferentes sistemas nacionais passam a comunicar entre si, garantindo que a informação chega onde é necessária, sem barreiras técnicas ou administrativas. Para os cidadãos e empresas, traduz-se em serviços públicos mais rápidos, confiáveis e centrados nas suas necessidades reais.
 
-O OOTS dirige-se tanto a autoridades competentes como a equipas técnicas da Administração Pública, que implementam e mantêm as ligações necessárias para garantir processos mais simples e transparentes.
-
-O OOTS é também um esforço de cooperação entre países europeus. Só com trabalho conjunto e partilha de experiências é possível tornar esta visão de serviços públicos digitais sem fronteiras em realidade.
+O OOTS dirige-se tanto a autoridades competentes como a equipas técnicas da Administração Pública, que implementam e mantêm as ligações necessárias para garantir processos mais simples e transparentes. E por isso mesmo é um esforço de cooperação entre países europeus. Só com trabalho conjunto e partilha de experiências é possível tornar esta visão de serviços públicos digitais sem fronteiras em realidade.
 
 Daí que o OOTS organize eventos nacionais em diferentes países europeus para divulgar o modelo, envolver equipas técnicas e autoridades competentes e aprofundar a colaboração necessária à sua implementação. Estes encontros permitem partilhar experiências, alinhar estratégias e criar uma rede ativa de cooperação entre Estados-Membros.
 
