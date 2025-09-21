@@ -1,7 +1,7 @@
 ![O que é o Mosaico?](https://github.com/amagovpt/OOTS/blob/main/Mosaico%20banner.png)
 
-## O Mosaico é um modelo comum para o desenvolvimento de serviços públicos digitais em Portugal. O seu propósito é simples: ajudar as equipas a criar serviços digitais mais ágeis, consistentes e centrados nas necessidades dos cidadãos e das empresas com uma abordagem partilhada e colaborativa.
-
+O Mosaico é um modelo comum para o desenvolvimento de serviços públicos digitais em Portugal. O seu propósito é simples: ajudar as equipas a criar serviços digitais mais ágeis, consistentes e centrados nas necessidades dos cidadãos e das empresas com uma abordagem partilhada e colaborativa.
+> 
 Desenvolvido e promovido pelo Centro de Competências Digitais da Administração Pública (TicAPP) da ARTE – Agência para a Reforma Tecnológica do Estado, I.P., este modelo comum baseia-se na reutilização de componentes e na adoção de padrões comuns e destina-se sobretudo a equipas técnicas, gestores de projeto, designers de serviços e decisores da Administração Pública que trabalham no desenho, implementação e evolução de serviços digitais. 
 
 O Mosaico disponibiliza guias, recursos, componentes reutilizáveis, padrões de design e exemplos práticos que ajudam as equipas a adotar boas práticas e a acelerar o desenvolvimento de serviços digitais. 
