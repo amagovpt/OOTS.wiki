@@ -14,6 +14,8 @@ Mais do que uma abordagem técnica, o Mosaico é um espaço de colaboração ent
 
 Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios, materiais de apoio, iniciativas em curso e resultados alcançados na sua jornada coletiva nos seguinte links: 
 •	[[Mosaico](url)](https://mosaico.gov.pt/)
+
 •	[[Área técnica da interoperabilidade](url)](https://mosaico.gov.pt/areas-tecnicas/interoperabilidade)
+
 •	[[Mais comunidades de prática do Mosaico](url)](https://mosaico.gov.pt/comunidades-de-pratica)
 
