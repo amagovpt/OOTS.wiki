@@ -1,3 +1,5 @@
+![Wiki](https://github.com/amagovpt/OOTS/blob/main/Wiki%20banner.png)
+
 Este wiki é um espaço vivo da comunidade de prática do Once-Only Technical System (OOTS). É um ponto de encontro digital, em constante construção, onde as ideias circulam e se transformam em conhecimento partilhado. O valor está na participação de cada um dos seus membros e na forma como cada contributo enriquece a comunidade, fortalecendo a interoperabilidade transfronteiriça dos serviços públicos digitais.
 
 Não existe um formato fixo nem um destino final: os conteúdos vão evoluindo conforme as discussões, os desafios e os interesses que surjam. A flexibilidade é a essência deste espaço: aberto a adaptações e a melhorias contínuas. Mais do que um repositório, esta wiki é um reflexo da colaboração entre pessoas e equipas. 
