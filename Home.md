@@ -1,7 +1,5 @@
 Esta wiki é um espaço vivo da comunidade de prática do Once-Only Technical System (OOTS). É um ponto de encontro digital, em constante construção, onde as ideias circulam e se transformam em conhecimento partilhado. O valor está na participação de cada um dos seus membros e na forma como cada contributo enriquece a comunidade, fortalecendo a interoperabilidade transfronteiriça dos serviços públicos digitais.
 
-Não existe um formato fixo nem um destino final: os conteúdos vão evoluindo conforme as discussões, os desafios e os interesses que surjam. A flexibilidade é a essência deste espaço: aberto a adaptações e a melhorias contínuas.
+Não existe um formato fixo nem um destino final: os conteúdos vão evoluindo conforme as discussões, os desafios e os interesses que surjam. A flexibilidade é a essência deste espaço: aberto a adaptações e a melhorias contínuas. Mais do que um repositório, esta wiki é um reflexo da colaboração entre pessoas e equipas. 
 
-Mais do que um repositório, esta wiki é um reflexo da colaboração entre pessoas e equipas. Participar significa deixar a sua marca neste processo coletivo, ajudando a manter viva a dinâmica da comunidade e a reforçar o espírito de cooperação.
-
-Convidamos-te a explorar os conteúdos, a participar nas discussões e a propor novas secções ou melhorar o que já existe. Quanto mais diversa for a participação, mais rica será a base de conhecimento que estamos a construir.
+Participar significa deixar a sua marca neste processo coletivo, ajudando a manter viva a dinâmica da comunidade e a reforçar o espírito de cooperação. Assim, convidamos-te a explorar os conteúdos, a participar nas discussões e a propor novas secções ou melhorar o que já existe. Quanto mais diversa for a participação, mais rica será a base de conhecimento que estamos a construir.
