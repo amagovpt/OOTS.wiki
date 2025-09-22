@@ -23,13 +23,3 @@ Sabe mais sobre o OOTS em:
   <a href="https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com">
     <img src="https://img.shields.io/badge/Interoperable%20Europe%20🔍︎-842db5?style=for-the-badge&logo=&logoColor=white" alt="Interoperable Europe"/>
   </a>
-</p>
-
-<p align="center">
-  <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com">
-    <img src="https://img.shields.io/badge/Europe%20Goes%20Once‒Only%20|%20Edition%20Croatia%202025-842db5?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
-  </a>
-</p>
-
-
-**Participa, acompanha as iniciativas e junta-te a esta rede em crescimento para construir connosco serviços públicos digitais mais simples e conectados em toda a Europa.**
