@@ -23,7 +23,7 @@ Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios,
 
 <p align="center">
   <a href="https://mosaico.gov.pt/areas-tecnicas/interoperabilidade">
-    <img src="https://img.shields.io/badge/Área%20técnica%20de%20interoperabilidade%20🔍︎-00dadc?style=for-the-badge&logo=&logoColor=black" alt="Área técnica da interoperabilidade"/>
+    <img src="https://img.shields.io/badge/Área%20técnica%20de%20interoperabilidade%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Área técnica da interoperabilidade"/>
   </a>
 </p>
 
