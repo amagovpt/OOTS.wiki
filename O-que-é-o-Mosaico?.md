@@ -23,13 +23,13 @@ Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios,
 
 <p align="center">
   <a href="https://mosaico.gov.pt/areas-tecnicas/interoperabilidade">
-    <img src="https://img.shields.io/badge/Área%20técnica%20de%20interoperabilidade%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Área técnica da interoperabilidade"/>
+    <img src="https://img.shields.io/badge/Área%20técnica%20de%20interoperabilidade%20🛠-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Área técnica da interoperabilidade"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://mosaico.gov.pt/comunidades-de-pratica">
-    <img src="https://img.shields.io/badge/Mais%20comunidades%20de%20prática%20do%20Mosaico%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Mais comunidades de prática do Mosaico"/>
+    <img src="https://img.shields.io/badge/Mais%20comunidades%20de%20prática%20do%20Mosaico%20🔗-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Mais comunidades de prática do Mosaico"/>
   </a>
 </p>
 
