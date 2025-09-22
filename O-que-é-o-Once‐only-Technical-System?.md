@@ -1,4 +1,4 @@
-![O que é o Once-only Technical System?](https://github.com/amagovpt/OOTS/blob/main/Once-only%20technical%20system%20banner.png)
+![O que é o Once-only Technical System?](https://github.com/amagovpt/OOTS/blob/main/banner%20OOTS.png)
 
 O Once-Only Technical System (OOTS) é uma iniciativa da Comissão Europeia que tem como objetivo simplificar a forma como cidadãos e empresas interagem com a Administração Pública. O princípio é simples: sempre que já forneceste uma informação a uma entidade pública, não deverás ter de o voltar a fazer. Em vez disso, a informação circula de forma segura entre organismos, poupando tempo e reduzindo burocracia. A vida dos cidadãos e das empresas é facilitada.
 
@@ -15,22 +15,21 @@ O primeiro evento teve lugar na Finlândia (outubro de 2024), seguiu depois para
 Sabe mais sobre o OOTS em: 
 <p align="center">
   <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com">
-    <img src="https://img.shields.io/badge/Once--only%20hub%20🌐-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Once-only hub"/>
+    <img src="https://img.shields.io/badge/Once--only%20hub%20🌐-842db5?style=for-the-badge&logo=&logoColor=white" alt="Once-only hub"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com">
-    <img src="https://img.shields.io/badge/Interoperable%20Europe%20🔍︎-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Interoperable Europe"/>
+    <img src="https://img.shields.io/badge/Interoperable%20Europe%20🔍︎-842db5?style=for-the-badge&logo=&logoColor=white" alt="Interoperable Europe"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com">
-    <img src="https://img.shields.io/badge/Europe%20Goes%20Once-Only%20%7C%20Edition%20Croatia%202025-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
+    <img src="https://img.shields.io/badge/Europe%20Goes%20Once‒Only%20|%20Edition%20Croatia%202025-842db5?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
   </a>
 </p>
-
 
 
 **Participa, acompanha as iniciativas e junta-te a esta rede em crescimento para construir connosco serviços públicos digitais mais simples e conectados em toda a Europa.**
