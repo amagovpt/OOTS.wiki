@@ -25,7 +25,7 @@ Valorizamos e promovemos a documentação aberta, a partilha de erros e sucessos
 **Abertura à experimentação, mas com responsabilidade institucional.**
 
 **Compromisso com a missão do OOTS.**
-Todos os membros contribuem para a implementação bem-sucedida do princípio do "Once Only" e para a promoção da interoperabilidade entre administrações públicas, com enfoque no serviço público e no cidadão. 
+Todos os membros contribuem para a implementação bem-sucedida do princípio do "once-only" e para a promoção da interoperabilidade entre administrações públicas, com enfoque no serviço público e no cidadão. 
 
 ### 2. Comportamentos esperados 
 
