@@ -9,6 +9,6 @@ Participar significa deixar a sua marca neste processo coletivo, ajudando a mant
 
 <p align="center">
   <a href="https://mosaico.gov.pt">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o Mosaico"/>
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico%🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o Mosaico"/>
   </a>
 </p>
