@@ -14,9 +14,22 @@ Mais do que uma abordagem técnica, o Mosaico é um espaço de colaboração ent
 
 Curiosidade despertada? Pode conhecer o Mosaico em detalhe, os seus princípios, materiais de apoio, iniciativas em curso e resultados alcançados na sua jornada coletiva nos seguinte links: 
 
-•	[[Mosaico](url)](https://mosaico.gov.pt/)
 
-•	[[Área técnica da interoperabilidade](url)](https://mosaico.gov.pt/areas-tecnicas/interoperabilidade)
+<p align="center">
+  <a href="https://mosaico.gov.pt">
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o Mosaico"/>
+  </a>
+</p>
 
-•	[[Mais comunidades de prática do Mosaico](url)](https://mosaico.gov.pt/comunidades-de-pratica)
+<p align="center">
+  <a href="https://mosaico.gov.pt/areas-tecnicas/interoperabilidade">
+    <img src="https://img.shields.io/badge/Área%20técnica%20da%20interoperabilidade%20🔍︎-00dadc?style=for-the-badge&logo=&logoColor=white" alt="Área técnica da interoperabilidade"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://mosaico.gov.pt/comunidades-de-pratica">
+    <img src="https://img.shields.io/badge/Mais%20comunidades%20de%20prática%20do%20Mosaico%20🔍︎-0902a2?style=for-the-badge&logo=&logoColor=white" alt="Mais comunidades de prática do Mosaico"/>
+  </a>
+</p>
 
