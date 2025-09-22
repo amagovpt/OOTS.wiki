@@ -8,7 +8,7 @@ Participar significa deixar a sua marca neste processo coletivo, ajudando a mant
 
 <p align="center">
   <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/610468075/About+OOTS">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20OOTS-842db5?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o OOTS"/>
+    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20OOTS%20🌍-842db5?style=for-the-badge&logo=&logoColor=white" alt="Saiba mais sobre o OOTS"/>
   </a>
 </p>
 
