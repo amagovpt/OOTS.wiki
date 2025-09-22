@@ -4,7 +4,7 @@ O Mosaico é um modelo comum para o desenvolvimento de serviços públicos digit
 > 
 Desenvolvido e promovido pelo Centro de Competências Digitais da Administração Pública (TicAPP) da ARTE – Agência para a Reforma Tecnológica do Estado, I.P., este modelo comum baseia-se na reutilização de componentes e na adoção de padrões comuns e destina-se sobretudo a equipas técnicas, gestores de projeto, designers de serviços e decisores da Administração Pública que trabalham no desenho, implementação e evolução de serviços digitais. 
 
-O Mosaico disponibiliza guias, recursos, componentes reutilizáveis, padrões de design e exemplos práticos que ajudam as equipas a adotar boas práticas e a acelerar o desenvolvimento de serviços digitais. 
+O Mosaico disponibiliza guias, recursos, componentes reutilizáveis e exemplos práticos que ajudam as equipas a adotar boas práticas e a acelerar o desenvolvimento de serviços digitais. 
 
 Os serviços deixam, assim, de ser projetos isolados e passam a fazer parte de um ecossistema coeso, no qual a experiência do utilizador é mais simples, previsível e acessível. Essa coerência facilita também a evolução dos serviços ao longo do tempo, reduzindo custos e aumentando a eficiência.
 
