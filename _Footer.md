@@ -1,1 +1,1 @@
-![Junta-te à Comunidade de Prática de OOTS](https://github.com/amagovpt/OOTS/blob/main/Footer.png)
+![Junte-se à Comunidade de Prática de OOTS](https://github.com/amagovpt/OOTS/blob/main/footer%20OOTS.png)
