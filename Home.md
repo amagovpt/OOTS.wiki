@@ -6,8 +6,6 @@ Não existe um formato fixo nem um destino final: os conteúdos vão evoluindo c
 
 Participar significa deixar a sua marca neste processo coletivo, ajudando a manter viva a dinâmica da comunidade e a reforçar o espírito de cooperação. Assim, convidamos-te a explorar os conteúdos, a participar nas discussões e a propor novas secções ou melhorar o que já existe. Quanto mais diversa for a participação, mais rica será a base de conhecimento que estamos a construir.
 
-<p align="center">
-  <a href="https://mosaico.gov.pt" target="_blank">
-    <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="Saiba mais sobre o Mosaico">
-  </a>
-</p>
+<a href="https://mosaico.gov.pt" target="_blank">
+  <img src="https://img.shields.io/badge/Saiba%20mais%20sobre%20o%20Mosaico-007BFF?style=for-the-badge&logo=&logoColor=white" />
+</a>
