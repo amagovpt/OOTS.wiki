@@ -12,3 +12,20 @@ Convidamo-lo(a) a participar ativamente, contribuindo com a sua experiência, vi
 Pode consultar o Código de Conduta aqui.
 
 Seja bem-vindo(a)!
+
+<a href="https://exemplo.com/mosaico"
+   role="button"
+   aria-label="Saiba mais sobre o Mosaico"
+   style="
+     background-color:#0d6efd;
+     color:#ffffff;
+     padding:0.75rem 1.25rem;
+     border-radius:0.5rem;
+     text-decoration:none;
+     display:inline-block;
+     font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+     font-weight:600;
+     box-shadow:0 1px 2px rgba(0,0,0,0.1);
+   ">
+  Saiba mais sobre o Mosaico
+</a>
