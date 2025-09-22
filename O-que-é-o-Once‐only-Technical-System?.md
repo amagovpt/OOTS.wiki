@@ -27,9 +27,10 @@ Sabe mais sobre o OOTS em:
 
 <p align="center">
   <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com">
-    <img src="https://img.shields.io/badge/Europe%20Goes%20Once-Only%20|%20Edition%20Croatia%202025%20🌍-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
+    <img src="https://img.shields.io/badge/Europe%20Goes%20Once-Only%20%7C%20Edition%20Croatia%202025-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
   </a>
 </p>
+
 
 
 **Participa, acompanha as iniciativas e junta-te a esta rede em crescimento para construir connosco serviços públicos digitais mais simples e conectados em toda a Europa.**
