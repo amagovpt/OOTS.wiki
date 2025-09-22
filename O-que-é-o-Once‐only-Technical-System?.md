@@ -13,8 +13,23 @@ Daí que o OOTS organize eventos nacionais em diferentes países europeus para d
 O primeiro evento teve lugar na Finlândia (outubro de 2024), seguiu depois para a Lituânia (abril de 2025) e acabou de passar por Portugal (25 e 26 de setembro de 2025), cada um com programas adaptados aos contextos locais e às necessidades de quem implementa o sistema. O próximo evento já está marcado para novembro de 2025, na Croácia, reforçando a continuidade deste ciclo de partilha e de fortalecimento da interoperabilidade europeia. 
 
 Sabe mais sobre o OOTS em: 
-* [[Once-Only Hub](url)](https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com)
-* [[Interoperable Europe](url)](https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com)
-* [[Europe Goes Once-Only | Edition Croatia 2025](url)](https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com)
+<p align="center">
+  <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com">
+    <img src="https://img.shields.io/badge/Once--only%20hub%20🌐-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Once-only hub"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://interoperable-europe.ec.europa.eu/collection/digital-building-blocks/solution/once-only-technical-system-oots?utm_source=chatgpt.com">
+    <img src="https://img.shields.io/badge/Interoperable%20Europe%20🔍︎-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Interoperable Europe"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/905219956/europe-goes-once-only-croatia-edition?utm_source=chatgpt.com">
+    <img src="https://img.shields.io/badge/Europe%20Goes%20Once-Only%20|%20Edition%20Croatia%202025%20🌍-ac53d1?style=for-the-badge&logo=&logoColor=white" alt="Europe Goes Once-Only | Edition Croatia 2025"/>
+  </a>
+</p>
+
 
 **Participa, acompanha as iniciativas e junta-te a esta rede em crescimento para construir connosco serviços públicos digitais mais simples e conectados em toda a Europa.**
