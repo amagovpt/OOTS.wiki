@@ -1,16 +1,22 @@
 ![O que é o Once-only Technical System?](https://github.com/amagovpt/OOTS/blob/main/banner%20OOTS.png)
 
-O Once-Only Technical System (OOTS) é uma iniciativa da Comissão Europeia que tem como objetivo simplificar a forma como cidadãos e empresas interagem com a Administração Pública. O princípio é simples: sempre que já forneceu uma informação a uma entidade pública, não deverá ter de o voltar a fazer. Em vez disso, a informação circula de forma segura entre organismos, poupando tempo e reduzindo burocracia. A vida dos cidadãos e das empresas é facilitada.
+**O que é o Once-Only Technical System (OOTS)?**
 
-Na prática, o OOTS funciona como uma infraestrutura técnica que permite a troca transfronteiriça de dados entre diferentes administrações públicas da União Europeia e dos seus 27 Estados-membros. Isto significa que documentos e informações essenciais podem ser reutilizados em vários contextos, como candidaturas, pedidos de licenças ou processos administrativos, independentemente do país em que se encontra.
+O Once-Only Technical System (OOTS) é um projeto da União Europeia que permite a troca automatizada e segura de dados entre entidades públicas de diferentes Estados-Membros, sem que cidadãos ou empresas tenham de fornecer a mesma informação mais do que uma vez. Implementado ao abrigo do Regulamento do Single Digital Gateway (SDG), o OOTS aplica o princípio “once-only” e tem como objetivo simplificar processos administrativos transfronteiriços, facilitando a vida de quem vive, trabalha ou estuda noutro país da UE.
 
-O grande impacto desta abordagem está na interoperabilidade: diferentes sistemas nacionais passam a comunicar entre si, garantindo que a informação chega onde é necessária, sem barreiras técnicas ou administrativas. Para os cidadãos e empresas, traduz-se em serviços públicos mais rápidos, confiáveis e centrados nas suas necessidades reais.
+**Como funciona?**
 
-O OOTS dirige-se tanto a autoridades competentes como a equipas técnicas da Administração Pública, que implementam e mantêm as ligações necessárias para garantir processos mais simples e transparentes. E por isso mesmo é um esforço de cooperação entre países europeus. Só com trabalho conjunto e partilha de experiências é possível tornar esta visão de serviços públicos digitais sem fronteiras em realidade.
+O sistema permite que autoridades públicas de diferentes Estados-Membros da União Europeia troquem dados de forma segura e automatizada, com o consentimento explícito do cidadão ou da empresa. Por exemplo:
+* Um cidadão português que se candidata a uma universidade na Bélgica pode autorizar a partilha dos seus diplomas diretamente entre as autoridades dos dois países.
+* Uma empresa que pretende operar noutro Estado-Membro pode reutilizar documentos já submetidos em Portugal, evitando duplicações.
 
-Daí que o OOTS organize eventos nacionais em diferentes países europeus para divulgar o modelo, envolver equipas técnicas e autoridades competentes e aprofundar a colaboração necessária à sua implementação. Estes encontros permitem partilhar experiências, alinhar estratégias e criar uma rede ativa de cooperação entre Estados-Membros.
+**Objetivo principal**
 
-O primeiro evento teve lugar na Finlândia (outubro de 2024), seguiu depois para a Lituânia (abril de 2025) e acabou de passar por Portugal (25 e 26 de setembro de 2025), cada um com programas adaptados aos contextos locais e às necessidades de quem implementa o sistema. O próximo evento já está marcado para novembro de 2025, na Croácia, reforçando a continuidade deste ciclo de partilha e de fortalecimento da interoperabilidade europeia. 
+O OOTS visa reduzir a burocracia, melhorar a eficiência dos serviços públicos e promover a interoperabilidade entre sistemas nacionais e europeus, respeitando sempre os princípios de proteção de dados e privacidade definidos pelo RGPD.
+
+**Implementação em Portugal**
+
+Portugal participa ativamente na implementação do OOTS através da plataforma gov.pt, que centraliza o acesso aos serviços públicos digitais. A **ARTE – Agência para a Reforma Tecnológica do Estado** é a entidade responsável pela coordenação nacional da integração com o sistema europeu.
 
 <p align="center">
   <a href="https://ec.europa.eu/digital-building-blocks/sites/spaces/OOTS/pages/565379323/OOTSHUB+Home?utm_source=chatgpt.com">
