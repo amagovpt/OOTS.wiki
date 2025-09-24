@@ -7,7 +7,7 @@ O Once-Only Technical System (OOTS) é um projeto da União Europeia que permite
 **Como funciona?**
 
 O sistema permite que autoridades públicas de diferentes Estados-Membros da União Europeia troquem dados de forma segura e automatizada, com o consentimento explícito do cidadão ou da empresa. Por exemplo:
-* Um cidadão português que se candidata a uma universidade na Bélgica pode autorizar a partilha dos seus diplomas diretamente entre as autoridades dos dois países.
+* Um cidadão português que se candidata a uma universidade na Bélgica pode autorizar a partilha dos seus diplomas diretamente entre as autoridades dos dois países;
 * Uma empresa que pretende operar noutro Estado-Membro pode reutilizar documentos já submetidos em Portugal, evitando duplicações.
 
 **Objetivo principal**
