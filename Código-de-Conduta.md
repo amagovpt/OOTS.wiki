@@ -1,10 +1,10 @@
 ![Código de Conduta](https://github.com/amagovpt/OOTS/blob/main/C%C3%B3digo%20de%20Conduta%20banner.png)
 
-### Propósito 
+# Propósito 
 
 Este Código de Conduta estabelece os princípios orientadores da participação na comunidade de prática do Once-only Technical System (OOTS). Pretende assegurar um ambiente colaborativo, respeitador, inclusivo e produtivo, onde todos os membros se sintam valorizados e motivados a contribuir para a interoperabilidade transfronteiriça e para a modernização digital da administração pública. 
 
-### 1. Princípios fundamentais 
+## 1. Princípios fundamentais 
 
 **Respeito mútuo.**
 Todos os membros devem tratar-se com cortesia, consideração e empatia, independentemente da função, instituição ou experiência. 
@@ -27,7 +27,7 @@ Valorizamos e promovemos a documentação aberta, a partilha de erros e sucessos
 **Compromisso com a missão do OOTS.**
 Todos os membros contribuem para a implementação bem-sucedida do princípio do "once-only" e para a promoção da interoperabilidade entre administrações públicas, com enfoque no serviço público e no cidadão. 
 
-### 2. Comportamentos esperados 
+## 2. Comportamentos esperados 
 
 1. Participar de forma construtiva e com espírito de entreajuda. 
 
@@ -43,7 +43,7 @@ Todos os membros contribuem para a implementação bem-sucedida do princípio do
 
 7. Garantir a acessibilidade e clareza dos conteúdos partilhados (exemplo: textos legíveis, uso de linguagem simples, descrição de imagens). 
 
-### 3. Compromisso com a comunidade 
+## 3. Compromisso com a comunidade 
 
 Ao participar na Comunidade de Prática do OOTS, cada membro compromete-se a cumprir este Código de Conduta e a contribuir para um espaço seguro, colaborativo e orientado para resultados de interesse público. 
 
@@ -61,7 +61,7 @@ Ao participar na Comunidade de Prática do OOTS, cada membro compromete-se a cum
 
 6. Spam ou utilização indevida de repositórios e fóruns. 
 
-### 5. Confidencialidade e responsabilidade 
+## 5. Confidencialidade e responsabilidade 
 
 1. Sempre que se partilharem dados ou casos reais, devem ser anonimizados, salvo indicação clara em contrário. 
 
@@ -69,11 +69,11 @@ Ao participar na Comunidade de Prática do OOTS, cada membro compromete-se a cum
 
 3. Cada membro é responsável pela sua conduta e pelas consequências da sua participação. 
 
-### 6. Moderação e dinamização 
+## 6. Moderação e dinamização 
 
 A comunidade de prática do OOTS tem uma coordenação responsável pela dinamização das atividades, moderação das interações, apoio aos membros e garantia do alinhamento com os objetivos estratégicos do OOTS Portugal. Compete também à coordenação assegurar o cumprimento do Código de Conduta, promover um ambiente de trabalho colaborativo e inclusivo, e facilitar a comunicação entre os diversos intervenientes, incluindo organismos públicos, parceiros técnicos e entidades europeias. A coordenação atua com transparência, imparcialidade e espírito de serviço público.   
 
-### 7. Consequências de violação 
+## 7. Consequências de violação 
 
 A coordenação da Comunidade de Prática reserva-se o direito de intervir em casos de violação deste código. As ações possíveis incluem: 
 
@@ -83,7 +83,7 @@ A coordenação da Comunidade de Prática reserva-se o direito de intervir em ca
 
 3. Exclusão permanente em casos graves ou reincidentes. 
 
-### 7. Participação Sustentável 
+## 7. Participação Sustentável 
 
 Para garantir comunidades vivas e relevantes, recomenda-se que os membros: 
 
@@ -93,7 +93,7 @@ Para garantir comunidades vivas e relevantes, recomenda-se que os membros:
 
 3. Dediquem, quando possível, parte do seu tempo a acolher e integrar novos membros (ex: responder a dúvidas, indicar recursos úteis). 
 
-### 8. Cultura de feedback 
+## 8. Cultura de feedback 
 
 1. A comunidade valoriza uma cultura de feedback aberto, respeitoso e útil. Para isso: 
 
@@ -105,6 +105,6 @@ Para garantir comunidades vivas e relevantes, recomenda-se que os membros:
 
 5. É valorizado o feedback sobre a própria comunidade, incluindo sugestões de melhoria. 
 
-### 9. Atualização e melhoria contínua 
+## 9. Atualização e melhoria contínua 
 
 Este Código será revisto periodicamente pela coordenação da comunidade de prática com base na experiência dos seus membros e nos seus contributos. Sugestões de melhoria podem ser enviadas diretamente aos elementos da coordenação. 
